@@ -2,7 +2,7 @@
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-4B5563?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-달력에 지출, 수입, 일정을 적고 목표 금액과 비교하는 데스크톱 프로그램입니다. 2018년 6월에 오픈소스 달력 라이브러리를 활용해 함께 만들었습니다.
+달력에 지출, 수입, 일정을 적고 목표 금액과 비교하는 데스크톱 프로그램입니다. 2018년 6월에 오픈소스 달력 라이브러리를 활용해 세 명이 함께 만들었습니다.
 
 ## 할 수 있는 일
 
@@ -13,6 +13,9 @@
 | 예산 | 유형별(생활, 교통, 기타) 지출과 목표 금액 |
 | 보고서 | 달마다 지출과 수입 정리 |
 | 계정 | 가입, 로그인, 찾기, 내 정보 수정 |
+
+## 내가 한 부분
+로그인, 지출·수입·일정 입력, 목표 금액, 월별 보고서를 맡았습니다.
 
 ## 구조
 

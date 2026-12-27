@@ -9,7 +9,7 @@ import javafx.collections.ObservableList;
 
 
 public class GoalMoneyDAO {
-	String url ="jdbc:mysql://127.0.0.1/?serverTimezone=UTC&verifyServerCertificate=false&useSSL=true&user=root&password=dmlwls159";
+	String url ="jdbc:mysql://127.0.0.1/?serverTimezone=UTC&verifyServerCertificate=false&useSSL=true";
 	private Connection conn;
 	private ResultSet rs;
 	Statement stmt=null;
@@ -18,7 +18,7 @@ public class GoalMoneyDAO {
 		 try {
 			 
 			 Class.forName("com.mysql.cj.jdbc.Driver");
-			 conn = DriverManager.getConnection(url);
+			 conn = DriverManager.getConnection(url, "root", System.getenv("DB_PASSWORD"));
 			 stmt=conn.createStatement();
 			 String useopensourcedb="use opensourcedb";
 			 stmt.executeUpdate(useopensourcedb);
